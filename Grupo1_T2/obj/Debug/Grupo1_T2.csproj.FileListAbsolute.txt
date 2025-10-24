@@ -1,0 +1,10 @@
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\bin\Debug\Grupo1_T2.exe.config
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\bin\Debug\Grupo1_T2.exe
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\bin\Debug\Grupo1_T2.pdb
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\obj\Debug\Grupo1_T2.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\obj\Debug\Grupo1_T2.Properties.Resources.resources
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\obj\Debug\Grupo1_T2.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\obj\Debug\Grupo1_T2.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\obj\Debug\Grupo1_T2.exe
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\obj\Debug\Grupo1_T2.pdb
+C:\Users\HP\source\repos\Grupo1_T2\Grupo1_T2\obj\Debug\Grupo1_T2.Form1.resources
